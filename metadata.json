@@ -1,0 +1,6 @@
+{
+  "name": "Planilha Fácil — Página de Vendas",
+  "description": "Crie, personalize, organize e exporte planilhas profissionais em minutos com modelos prontos, alertas visuais e exportação em Excel, PDF, CSV e ODS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
