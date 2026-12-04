@@ -14,7 +14,7 @@ import { PricingSection } from './components/PricingSection';
 import { SalesNotificationToast } from './components/SalesNotificationToast';
 import { SocialProofPrints } from './components/SocialProofPrints';
 import { TemplatesShowcase } from './components/TemplatesShowcase';
-import { CHECKOUT_URLS } from './data/salesData';
+import { APP_URL, CHECKOUT_URLS } from './data/salesData';
 
 export default function App() {
 
@@ -381,6 +381,9 @@ export default function App() {
             </a>
             <a href="#duvidas" className="hover:text-white">
               Dúvidas
+            </a>
+            <a href={APP_URL} className="font-semibold text-[#7BE4B3] hover:text-white">
+              Acessar o app
             </a>
           </div>
         </div>

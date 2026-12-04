@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { APP_URL } from '../data/salesData';
 
 interface NavbarProps {
   onSelectPlanClick: () => void;
@@ -53,6 +54,12 @@ export function Navbar({ onSelectPlanClick }: NavbarProps) {
 
         {/* Zone 3: Single primary action */}
         <div className="flex shrink-0 items-center gap-2">
+          <a
+            href={APP_URL}
+            className="hidden shrink-0 whitespace-nowrap rounded-lg border border-[#087653] px-4 py-2.5 text-sm font-semibold text-[#087653] transition-colors duration-150 hover:bg-[#F2F7F4] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087653] sm:inline-flex"
+          >
+            Acessar o app
+          </a>
           <button
             type="button"
             onClick={onSelectPlanClick}
@@ -97,6 +104,13 @@ export function Navbar({ onSelectPlanClick }: NavbarProps) {
             >
               Ver planos com 50% OFF
             </button>
+            <a
+              href={APP_URL}
+              onClick={() => setMobileOpen(false)}
+              className="mt-2 w-full rounded-lg border border-[#087653] px-4 py-3 text-center text-sm font-semibold text-[#087653] hover:bg-[#F2F7F4]"
+            >
+              Acessar o app
+            </a>
           </nav>
         </div>
       )}

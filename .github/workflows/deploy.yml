@@ -24,6 +24,12 @@ jobs:
           node-version: 22
       - run: npm install --legacy-peer-deps
       - run: npm run build
+      - name: Build do app (sistema)
+        working-directory: app
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+      - run: cp -r app/dist dist/app
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

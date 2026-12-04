@@ -1,0 +1,6 @@
+{
+  "name": "Planilha Fácil",
+  "description": "Sistema inteligente de criação, personalização, edição e exportação de planilhas profissionais em Excel, PDF, CSV e ODS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

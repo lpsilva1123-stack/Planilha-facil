@@ -1,5 +1,8 @@
 export type PlanId = 'monthly' | 'annual';
 
+// Link do sistema Planilha Fácil (publicado em /app/ no mesmo site)
+export const APP_URL = './app/';
+
 export const CHECKOUT_URLS: Record<PlanId, string> = {
   monthly: 'https://pay.kiwify.com.br/NT9el1Z',
   annual: 'https://pay.kiwify.com.br/V3FGG4h',
